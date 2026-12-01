@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-01T22:18:30.306Z",
+  "org": "WPPlugins",
+  "total_repos": 19570,
+  "main_branch_repos": 2129,
+  "master_branch_repos": 17441,
+  "total_stars": 523,
+  "total_forks": 635,
+  "views_14d_total": 44,
+  "clones_14d_total": 2605,
+  "traffic_repos_covered": 500,
+  "traffic_synced_this_run": 500,
+  "stopped_for_budget": false,
+  "rate_limit_remaining": 11434,
+  "top_by_views_14d": [
+    {
+      "name": "360-product-rotation",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "3b-meteo",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "2fas-light",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "a-function-hitman",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "hello-poppet",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "accesspress-anonymous-post",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "translation-detector",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "payment-gateway-authorizenet-woocommerce",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "isosize-clothing-size-widget-for-retailers",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "wincache-object-cache-backend",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "merge-minify-refresh",
+      "views_14d": 1,
+      "stars": 0
+    },
+    {
+      "name": "flatty-flat-admin-theme",
+      "views_14d": 1,
+      "stars": 1
+    },
+    {
+      "name": "1stpaygateway-for-woocommerce",
+      "views_14d": 1,
+      "stars": 0
+    },
+    {
+      "name": "001-prime-strategy-translate-accelerator",
+      "views_14d": 1,
+      "stars": 0
+    },
+    {
+      "name": "1000grad-epaper",
+      "views_14d": 1,
+      "stars": 0
+    }
+  ],
+  "top_by_stars": [
+    {
+      "name": "added-to-cart-popup-woocommerce",
+      "stars": 9,
+      "forks": 4
+    },
+    {
+      "name": "side-cart-woocommerce",
+      "stars": 8,
+      "forks": 1
+    },
+    {
+      "name": "stockunlocks",
+      "stars": 8,
+      "forks": 6
+    },
+    {
+      "name": "web-to-print-online-designer",
+      "stars": 7,
+      "forks": 5
+    },
+    {
+      "name": "flexible-checkout-fields",
+      "stars": 6,
+      "forks": 0
+    },
+    {
+      "name": "states-cities-and-places-for-woocommerce",
+      "stars": 5,
+      "forks": 8
+    },
+    {
+      "name": "zodiacpress",
+      "stars": 5,
+      "forks": 3
+    },
+    {
+      "name": "wc-frontend-manager",
+      "stars": 4,
+      "forks": 8
+    },
+    {
+      "name": "featured-products-first-for-woocommerce",
+      "stars": 3,
+      "forks": 0
+    },
+    {
+      "name": "wpml-to-multilingualpress",
+      "stars": 3,
+      "forks": 0
+    },
+    {
+      "name": "bookly-responsive-appointment-booking-tool",
+      "stars": 3,
+      "forks": 3
+    },
+    {
+      "name": "wp-inspect",
+      "stars": 3,
+      "forks": 1
+    },
+    {
+      "name": "ajaxflow",
+      "stars": 3,
+      "forks": 0
+    },
+    {
+      "name": "tigo-money-payment-gateway",
+      "stars": 3,
+      "forks": 1
+    },
+    {
+      "name": "customer-area",
+      "stars": 3,
+      "forks": 0
+    }
+  ]
+}
