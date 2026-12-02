@@ -1,37 +1,37 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-01T22:18:30.306Z`
+Updated: `2026-12-02T22:16:37.084Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 19570 |
-| Repos on `main` | 2129 |
-| Repos still on `master` | 17441 |
-| Total stars | 523 |
+| Total mirrored repos | 19904 |
+| Repos on `main` | 19358 |
+| Repos still on `master` | 546 |
+| Total stars | 527 |
 | Total forks | 635 |
-| Recorded 14-day views | 44 |
-| Recorded 14-day clones | 2605 |
-| Repos with traffic snapshot | 500 |
+| Recorded 14-day views | 121 |
+| Recorded 14-day clones | 7226 |
+| Repos with traffic snapshot | 1000 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
-| [360-product-rotation](https://github.com/WPPlugins/360-product-rotation) | 3 | 0 |
+| [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 10 | 1 |
+| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 8 | 1 |
+| [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 6 | 1 |
+| [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 | [3b-meteo](https://github.com/WPPlugins/3b-meteo) | 3 | 0 |
+| [pmpro-register-helper](https://github.com/WPPlugins/pmpro-register-helper) | 3 | 0 |
+| [talkbareu](https://github.com/WPPlugins/talkbareu) | 3 | 0 |
+| [woo-shipment-tracking-order-tracking](https://github.com/WPPlugins/woo-shipment-tracking-order-tracking) | 3 | 0 |
+| [wow-progress](https://github.com/WPPlugins/wow-progress) | 3 | 0 |
 | [2fas-light](https://github.com/WPPlugins/2fas-light) | 2 | 0 |
+| [360-product-rotation](https://github.com/WPPlugins/360-product-rotation) | 2 | 0 |
 | [a-function-hitman](https://github.com/WPPlugins/a-function-hitman) | 2 | 0 |
 | [hello-poppet](https://github.com/WPPlugins/hello-poppet) | 2 | 0 |
 | [accesspress-anonymous-post](https://github.com/WPPlugins/accesspress-anonymous-post) | 2 | 0 |
 | [translation-detector](https://github.com/WPPlugins/translation-detector) | 2 | 0 |
-| [payment-gateway-authorizenet-woocommerce](https://github.com/WPPlugins/payment-gateway-authorizenet-woocommerce) | 2 | 0 |
-| [isosize-clothing-size-widget-for-retailers](https://github.com/WPPlugins/isosize-clothing-size-widget-for-retailers) | 2 | 0 |
-| [wincache-object-cache-backend](https://github.com/WPPlugins/wincache-object-cache-backend) | 2 | 0 |
-| [merge-minify-refresh](https://github.com/WPPlugins/merge-minify-refresh) | 1 | 0 |
-| [flatty-flat-admin-theme](https://github.com/WPPlugins/flatty-flat-admin-theme) | 1 | 1 |
-| [1stpaygateway-for-woocommerce](https://github.com/WPPlugins/1stpaygateway-for-woocommerce) | 1 | 0 |
-| [001-prime-strategy-translate-accelerator](https://github.com/WPPlugins/001-prime-strategy-translate-accelerator) | 1 | 0 |
-| [1000grad-epaper](https://github.com/WPPlugins/1000grad-epaper) | 1 | 0 |
 
 ## Top 15 by Stars
 

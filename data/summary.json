@@ -1,21 +1,36 @@
 {
-  "generated_at": "2026-12-01T22:18:30.306Z",
+  "generated_at": "2026-12-02T22:16:37.084Z",
   "org": "WPPlugins",
-  "total_repos": 19570,
-  "main_branch_repos": 2129,
-  "master_branch_repos": 17441,
-  "total_stars": 523,
+  "total_repos": 19904,
+  "main_branch_repos": 19358,
+  "master_branch_repos": 546,
+  "total_stars": 527,
   "total_forks": 635,
-  "views_14d_total": 44,
-  "clones_14d_total": 2605,
-  "traffic_repos_covered": 500,
+  "views_14d_total": 121,
+  "clones_14d_total": 7226,
+  "traffic_repos_covered": 1000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 11434,
+  "rate_limit_remaining": 11410,
   "top_by_views_14d": [
     {
-      "name": "360-product-rotation",
-      "views_14d": 3,
+      "name": "wp-recipe-maker",
+      "views_14d": 10,
+      "stars": 1
+    },
+    {
+      "name": "wp-store-locator",
+      "views_14d": 8,
+      "stars": 1
+    },
+    {
+      "name": "wp-cerber",
+      "views_14d": 6,
+      "stars": 1
+    },
+    {
+      "name": "facebook-dashboard",
+      "views_14d": 4,
       "stars": 0
     },
     {
@@ -24,7 +39,32 @@
       "stars": 0
     },
     {
+      "name": "pmpro-register-helper",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "talkbareu",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "woo-shipment-tracking-order-tracking",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "wow-progress",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
       "name": "2fas-light",
+      "views_14d": 2,
+      "stars": 0
+    },
+    {
+      "name": "360-product-rotation",
       "views_14d": 2,
       "stars": 0
     },
@@ -46,46 +86,6 @@
     {
       "name": "translation-detector",
       "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "payment-gateway-authorizenet-woocommerce",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "isosize-clothing-size-widget-for-retailers",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "wincache-object-cache-backend",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "merge-minify-refresh",
-      "views_14d": 1,
-      "stars": 0
-    },
-    {
-      "name": "flatty-flat-admin-theme",
-      "views_14d": 1,
-      "stars": 1
-    },
-    {
-      "name": "1stpaygateway-for-woocommerce",
-      "views_14d": 1,
-      "stars": 0
-    },
-    {
-      "name": "001-prime-strategy-translate-accelerator",
-      "views_14d": 1,
-      "stars": 0
-    },
-    {
-      "name": "1000grad-epaper",
-      "views_14d": 1,
       "stars": 0
     }
   ],
