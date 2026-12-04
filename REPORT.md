@@ -1,37 +1,37 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-02T22:16:37.084Z`
+Updated: `2026-12-04T01:43:46.438Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 19904 |
-| Repos on `main` | 19358 |
+| Total mirrored repos | 20278 |
+| Repos on `main` | 19732 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
 | Total forks | 635 |
-| Recorded 14-day views | 121 |
-| Recorded 14-day clones | 7226 |
-| Repos with traffic snapshot | 1000 |
+| Recorded 14-day views | 226 |
+| Recorded 14-day clones | 15005 |
+| Repos with traffic snapshot | 1500 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
-| [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 10 | 1 |
-| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 8 | 1 |
+| [estatik](https://github.com/WPPlugins/estatik) | 8 | 0 |
+| [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 7 | 1 |
+| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 7 | 1 |
 | [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 6 | 1 |
 | [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
+| [miniorange-2-factor-authentication](https://github.com/WPPlugins/miniorange-2-factor-authentication) | 4 | 0 |
+| [beds24-online-booking](https://github.com/WPPlugins/beds24-online-booking) | 4 | 0 |
 | [3b-meteo](https://github.com/WPPlugins/3b-meteo) | 3 | 0 |
 | [pmpro-register-helper](https://github.com/WPPlugins/pmpro-register-helper) | 3 | 0 |
 | [talkbareu](https://github.com/WPPlugins/talkbareu) | 3 | 0 |
 | [woo-shipment-tracking-order-tracking](https://github.com/WPPlugins/woo-shipment-tracking-order-tracking) | 3 | 0 |
 | [wow-progress](https://github.com/WPPlugins/wow-progress) | 3 | 0 |
-| [2fas-light](https://github.com/WPPlugins/2fas-light) | 2 | 0 |
+| [title-remover](https://github.com/WPPlugins/title-remover) | 3 | 0 |
+| [commission-junction-link-shortcode](https://github.com/WPPlugins/commission-junction-link-shortcode) | 3 | 0 |
 | [360-product-rotation](https://github.com/WPPlugins/360-product-rotation) | 2 | 0 |
-| [a-function-hitman](https://github.com/WPPlugins/a-function-hitman) | 2 | 0 |
-| [hello-poppet](https://github.com/WPPlugins/hello-poppet) | 2 | 0 |
-| [accesspress-anonymous-post](https://github.com/WPPlugins/accesspress-anonymous-post) | 2 | 0 |
-| [translation-detector](https://github.com/WPPlugins/translation-detector) | 2 | 0 |
 
 ## Top 15 by Stars
 

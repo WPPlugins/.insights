@@ -1,26 +1,31 @@
 {
-  "generated_at": "2026-12-02T22:16:37.084Z",
+  "generated_at": "2026-12-04T01:43:46.438Z",
   "org": "WPPlugins",
-  "total_repos": 19904,
-  "main_branch_repos": 19358,
+  "total_repos": 20278,
+  "main_branch_repos": 19732,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 635,
-  "views_14d_total": 121,
-  "clones_14d_total": 7226,
-  "traffic_repos_covered": 1000,
+  "views_14d_total": 226,
+  "clones_14d_total": 15005,
+  "traffic_repos_covered": 1500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 11410,
+  "rate_limit_remaining": 11305,
   "top_by_views_14d": [
     {
+      "name": "estatik",
+      "views_14d": 8,
+      "stars": 0
+    },
+    {
       "name": "wp-recipe-maker",
-      "views_14d": 10,
+      "views_14d": 7,
       "stars": 1
     },
     {
       "name": "wp-store-locator",
-      "views_14d": 8,
+      "views_14d": 7,
       "stars": 1
     },
     {
@@ -30,6 +35,16 @@
     },
     {
       "name": "facebook-dashboard",
+      "views_14d": 4,
+      "stars": 0
+    },
+    {
+      "name": "miniorange-2-factor-authentication",
+      "views_14d": 4,
+      "stars": 0
+    },
+    {
+      "name": "beds24-online-booking",
       "views_14d": 4,
       "stars": 0
     },
@@ -59,32 +74,17 @@
       "stars": 0
     },
     {
-      "name": "2fas-light",
-      "views_14d": 2,
+      "name": "title-remover",
+      "views_14d": 3,
+      "stars": 0
+    },
+    {
+      "name": "commission-junction-link-shortcode",
+      "views_14d": 3,
       "stars": 0
     },
     {
       "name": "360-product-rotation",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "a-function-hitman",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "hello-poppet",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "accesspress-anonymous-post",
-      "views_14d": 2,
-      "stars": 0
-    },
-    {
-      "name": "translation-detector",
       "views_14d": 2,
       "stars": 0
     }
