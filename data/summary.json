@@ -1,18 +1,33 @@
 {
-  "generated_at": "2026-12-04T01:43:46.438Z",
+  "generated_at": "2026-12-04T15:38:42.828Z",
   "org": "WPPlugins",
-  "total_repos": 20278,
-  "main_branch_repos": 19732,
+  "total_repos": 20413,
+  "main_branch_repos": 19867,
   "master_branch_repos": 546,
   "total_stars": 527,
-  "total_forks": 635,
-  "views_14d_total": 226,
-  "clones_14d_total": 15005,
-  "traffic_repos_covered": 1500,
+  "total_forks": 637,
+  "views_14d_total": 480,
+  "clones_14d_total": 22139,
+  "traffic_repos_covered": 2000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 11305,
+  "rate_limit_remaining": 11114,
   "top_by_views_14d": [
+    {
+      "name": "wpml-to-multilingualpress",
+      "views_14d": 15,
+      "stars": 3
+    },
+    {
+      "name": "bookly-responsive-appointment-booking-tool",
+      "views_14d": 13,
+      "stars": 3
+    },
+    {
+      "name": "sitepress-multilingual-cms",
+      "views_14d": 12,
+      "stars": 0
+    },
     {
       "name": "estatik",
       "views_14d": 8,
@@ -34,6 +49,11 @@
       "stars": 1
     },
     {
+      "name": "jigsaw-planet",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
       "name": "facebook-dashboard",
       "views_14d": 4,
       "stars": 0
@@ -45,6 +65,11 @@
     },
     {
       "name": "beds24-online-booking",
+      "views_14d": 4,
+      "stars": 0
+    },
+    {
+      "name": "woocommerce-total-web-solutions-gateway",
       "views_14d": 4,
       "stars": 0
     },
@@ -61,31 +86,6 @@
     {
       "name": "talkbareu",
       "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "woo-shipment-tracking-order-tracking",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "wow-progress",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "title-remover",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "commission-junction-link-shortcode",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "360-product-rotation",
-      "views_14d": 2,
       "stars": 0
     }
   ],
