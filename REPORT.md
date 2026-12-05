@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-05T01:28:03.053Z`
+Updated: `2026-12-05T16:09:41.382Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 20502 |
-| Repos on `main` | 19956 |
+| Total mirrored repos | 20697 |
+| Repos on `main` | 20151 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
 | Total forks | 636 |
-| Recorded 14-day views | 661 |
-| Recorded 14-day clones | 28926 |
-| Repos with traffic snapshot | 2500 |
+| Recorded 14-day views | 900 |
+| Recorded 14-day clones | 37264 |
+| Repos with traffic snapshot | 3000 |
 
 ## Top 15 by 14-Day Views
 
@@ -20,18 +20,18 @@ Updated: `2026-12-05T01:28:03.053Z`
 | [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 15 | 3 |
 | [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 13 | 3 |
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 10 | 0 |
+| [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 7 | 1 |
 | [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
 | [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 5 | 1 |
 | [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
+| [shiftcontroller](https://github.com/WPPlugins/shiftcontroller) | 5 | 0 |
+| [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
+| [uncanny-learndash-toolkit](https://github.com/WPPlugins/uncanny-learndash-toolkit) | 5 | 0 |
 | [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 | [miniorange-2-factor-authentication](https://github.com/WPPlugins/miniorange-2-factor-authentication) | 4 | 0 |
 | [beds24-online-booking](https://github.com/WPPlugins/beds24-online-booking) | 4 | 0 |
 | [jigsaw-planet](https://github.com/WPPlugins/jigsaw-planet) | 4 | 0 |
-| [woocommerce-total-web-solutions-gateway](https://github.com/WPPlugins/woocommerce-total-web-solutions-gateway) | 4 | 0 |
-| [3b-meteo](https://github.com/WPPlugins/3b-meteo) | 3 | 0 |
-| [pmpro-register-helper](https://github.com/WPPlugins/pmpro-register-helper) | 3 | 0 |
-| [talkbareu](https://github.com/WPPlugins/talkbareu) | 3 | 0 |
 
 ## Top 15 by Stars
 

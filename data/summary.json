@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T01:28:03.053Z",
+  "generated_at": "2026-12-05T16:09:41.382Z",
   "org": "WPPlugins",
-  "total_repos": 20502,
-  "main_branch_repos": 19956,
+  "total_repos": 20697,
+  "main_branch_repos": 20151,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 636,
-  "views_14d_total": 661,
-  "clones_14d_total": 28926,
-  "traffic_repos_covered": 2500,
+  "views_14d_total": 900,
+  "clones_14d_total": 37264,
+  "traffic_repos_covered": 3000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 11118,
+  "rate_limit_remaining": 11104,
   "top_by_views_14d": [
     {
       "name": "wpml-to-multilingualpress",
@@ -25,6 +25,11 @@
     },
     {
       "name": "sitepress-multilingual-cms",
+      "views_14d": 10,
+      "stars": 0
+    },
+    {
+      "name": "wp-accessibility",
       "views_14d": 10,
       "stars": 0
     },
@@ -49,6 +54,21 @@
       "stars": 1
     },
     {
+      "name": "shiftcontroller",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
+      "name": "the-online-booking-system",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
+      "name": "uncanny-learndash-toolkit",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
       "name": "facebook-dashboard",
       "views_14d": 4,
       "stars": 0
@@ -66,26 +86,6 @@
     {
       "name": "jigsaw-planet",
       "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "woocommerce-total-web-solutions-gateway",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "3b-meteo",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "pmpro-register-helper",
-      "views_14d": 3,
-      "stars": 0
-    },
-    {
-      "name": "talkbareu",
-      "views_14d": 3,
       "stars": 0
     }
   ],
