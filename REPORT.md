@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-04T15:38:42.828Z`
+Updated: `2026-12-05T01:28:03.053Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 20413 |
-| Repos on `main` | 19867 |
+| Total mirrored repos | 20502 |
+| Repos on `main` | 19956 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
-| Total forks | 637 |
-| Recorded 14-day views | 480 |
-| Recorded 14-day clones | 22139 |
-| Repos with traffic snapshot | 2000 |
+| Total forks | 636 |
+| Recorded 14-day views | 661 |
+| Recorded 14-day clones | 28926 |
+| Repos with traffic snapshot | 2500 |
 
 ## Top 15 by 14-Day Views
 
@@ -19,15 +19,15 @@ Updated: `2026-12-04T15:38:42.828Z`
 | :--- | ---: | ---: |
 | [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 15 | 3 |
 | [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 13 | 3 |
-| [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 12 | 0 |
-| [estatik](https://github.com/WPPlugins/estatik) | 8 | 0 |
+| [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 10 | 0 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 7 | 1 |
-| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 7 | 1 |
-| [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 6 | 1 |
-| [jigsaw-planet](https://github.com/WPPlugins/jigsaw-planet) | 5 | 0 |
+| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
+| [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 5 | 1 |
+| [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 | [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 | [miniorange-2-factor-authentication](https://github.com/WPPlugins/miniorange-2-factor-authentication) | 4 | 0 |
 | [beds24-online-booking](https://github.com/WPPlugins/beds24-online-booking) | 4 | 0 |
+| [jigsaw-planet](https://github.com/WPPlugins/jigsaw-planet) | 4 | 0 |
 | [woocommerce-total-web-solutions-gateway](https://github.com/WPPlugins/woocommerce-total-web-solutions-gateway) | 4 | 0 |
 | [3b-meteo](https://github.com/WPPlugins/3b-meteo) | 3 | 0 |
 | [pmpro-register-helper](https://github.com/WPPlugins/pmpro-register-helper) | 3 | 0 |
