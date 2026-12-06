@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T16:09:41.382Z",
+  "generated_at": "2026-12-06T00:46:51.643Z",
   "org": "WPPlugins",
-  "total_repos": 20697,
-  "main_branch_repos": 20151,
+  "total_repos": 20806,
+  "main_branch_repos": 20260,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 636,
-  "views_14d_total": 900,
-  "clones_14d_total": 37264,
-  "traffic_repos_covered": 3000,
+  "views_14d_total": 1114,
+  "clones_14d_total": 45641,
+  "traffic_repos_covered": 3500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 11104,
+  "rate_limit_remaining": 10844,
   "top_by_views_14d": [
     {
       "name": "wpml-to-multilingualpress",
@@ -24,13 +24,18 @@
       "stars": 3
     },
     {
-      "name": "sitepress-multilingual-cms",
+      "name": "wp-accessibility",
       "views_14d": 10,
       "stars": 0
     },
     {
-      "name": "wp-accessibility",
-      "views_14d": 10,
+      "name": "sitepress-multilingual-cms",
+      "views_14d": 9,
+      "stars": 0
+    },
+    {
+      "name": "bangla-font-fixer",
+      "views_14d": 8,
       "stars": 0
     },
     {
@@ -44,27 +49,12 @@
       "stars": 1
     },
     {
-      "name": "wp-cerber",
-      "views_14d": 5,
-      "stars": 1
-    },
-    {
       "name": "cache-external-scripts",
       "views_14d": 5,
       "stars": 1
     },
     {
-      "name": "shiftcontroller",
-      "views_14d": 5,
-      "stars": 0
-    },
-    {
       "name": "the-online-booking-system",
-      "views_14d": 5,
-      "stars": 0
-    },
-    {
-      "name": "uncanny-learndash-toolkit",
       "views_14d": 5,
       "stars": 0
     },
@@ -74,9 +64,9 @@
       "stars": 0
     },
     {
-      "name": "miniorange-2-factor-authentication",
+      "name": "wp-cerber",
       "views_14d": 4,
-      "stars": 0
+      "stars": 1
     },
     {
       "name": "beds24-online-booking",
@@ -85,6 +75,16 @@
     },
     {
       "name": "jigsaw-planet",
+      "views_14d": 4,
+      "stars": 0
+    },
+    {
+      "name": "woocommerce-total-web-solutions-gateway",
+      "views_14d": 4,
+      "stars": 0
+    },
+    {
+      "name": "hawaiian-characters",
       "views_14d": 4,
       "stars": 0
     }
