@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-06T08:21:12.838Z`
+Updated: `2026-12-06T21:10:11.120Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 20873 |
-| Repos on `main` | 20327 |
+| Total mirrored repos | 21019 |
+| Repos on `main` | 20473 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
 | Total forks | 636 |
-| Recorded 14-day views | 1340 |
-| Recorded 14-day clones | 54667 |
-| Repos with traffic snapshot | 4000 |
+| Recorded 14-day views | 1564 |
+| Recorded 14-day clones | 63590 |
+| Repos with traffic snapshot | 4500 |
 
 ## Top 15 by 14-Day Views
 
@@ -21,17 +21,17 @@ Updated: `2026-12-06T08:21:12.838Z`
 | [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 13 | 3 |
 | [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 9 | 0 |
+| [joomsport-sports-league-results-management](https://github.com/WPPlugins/joomsport-sports-league-results-management) | 9 | 0 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 7 | 1 |
 | [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
+| [yith-woocommerce-product-add-ons](https://github.com/WPPlugins/yith-woocommerce-product-add-ons) | 6 | 0 |
 | [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 | [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
 | [beaver-builder-lite-version](https://github.com/WPPlugins/beaver-builder-lite-version) | 5 | 0 |
 | [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 | [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 4 | 1 |
 | [beds24-online-booking](https://github.com/WPPlugins/beds24-online-booking) | 4 | 0 |
-| [jigsaw-planet](https://github.com/WPPlugins/jigsaw-planet) | 4 | 0 |
-| [woocommerce-total-web-solutions-gateway](https://github.com/WPPlugins/woocommerce-total-web-solutions-gateway) | 4 | 0 |
 
 ## Top 15 by Stars
 

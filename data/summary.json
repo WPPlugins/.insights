@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T08:21:12.838Z",
+  "generated_at": "2026-12-06T21:10:11.120Z",
   "org": "WPPlugins",
-  "total_repos": 20873,
-  "main_branch_repos": 20327,
+  "total_repos": 21019,
+  "main_branch_repos": 20473,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 636,
-  "views_14d_total": 1340,
-  "clones_14d_total": 54667,
-  "traffic_repos_covered": 4000,
+  "views_14d_total": 1564,
+  "clones_14d_total": 63590,
+  "traffic_repos_covered": 4500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10901,
+  "rate_limit_remaining": 10902,
   "top_by_views_14d": [
     {
       "name": "wpml-to-multilingualpress",
@@ -34,6 +34,11 @@
       "stars": 0
     },
     {
+      "name": "joomsport-sports-league-results-management",
+      "views_14d": 9,
+      "stars": 0
+    },
+    {
       "name": "bangla-font-fixer",
       "views_14d": 8,
       "stars": 0
@@ -47,6 +52,11 @@
       "name": "wp-store-locator",
       "views_14d": 6,
       "stars": 1
+    },
+    {
+      "name": "yith-woocommerce-product-add-ons",
+      "views_14d": 6,
+      "stars": 0
     },
     {
       "name": "cache-external-scripts",
@@ -75,16 +85,6 @@
     },
     {
       "name": "beds24-online-booking",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "jigsaw-planet",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "woocommerce-total-web-solutions-gateway",
       "views_14d": 4,
       "stars": 0
     }
