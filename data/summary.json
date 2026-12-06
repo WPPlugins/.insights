@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T00:46:51.643Z",
+  "generated_at": "2026-12-06T08:21:12.838Z",
   "org": "WPPlugins",
-  "total_repos": 20806,
-  "main_branch_repos": 20260,
+  "total_repos": 20873,
+  "main_branch_repos": 20327,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 636,
-  "views_14d_total": 1114,
-  "clones_14d_total": 45641,
-  "traffic_repos_covered": 3500,
+  "views_14d_total": 1340,
+  "clones_14d_total": 54667,
+  "traffic_repos_covered": 4000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10844,
+  "rate_limit_remaining": 10901,
   "top_by_views_14d": [
     {
       "name": "wpml-to-multilingualpress",
@@ -59,6 +59,11 @@
       "stars": 0
     },
     {
+      "name": "beaver-builder-lite-version",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
       "name": "facebook-dashboard",
       "views_14d": 4,
       "stars": 0
@@ -80,11 +85,6 @@
     },
     {
       "name": "woocommerce-total-web-solutions-gateway",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "hawaiian-characters",
       "views_14d": 4,
       "stars": 0
     }

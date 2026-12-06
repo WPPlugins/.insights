@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-06T00:46:51.643Z`
+Updated: `2026-12-06T08:21:12.838Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 20806 |
-| Repos on `main` | 20260 |
+| Total mirrored repos | 20873 |
+| Repos on `main` | 20327 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
 | Total forks | 636 |
-| Recorded 14-day views | 1114 |
-| Recorded 14-day clones | 45641 |
-| Repos with traffic snapshot | 3500 |
+| Recorded 14-day views | 1340 |
+| Recorded 14-day clones | 54667 |
+| Repos with traffic snapshot | 4000 |
 
 ## Top 15 by 14-Day Views
 
@@ -26,12 +26,12 @@ Updated: `2026-12-06T00:46:51.643Z`
 | [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
 | [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 | [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
+| [beaver-builder-lite-version](https://github.com/WPPlugins/beaver-builder-lite-version) | 5 | 0 |
 | [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 | [wp-cerber](https://github.com/WPPlugins/wp-cerber) | 4 | 1 |
 | [beds24-online-booking](https://github.com/WPPlugins/beds24-online-booking) | 4 | 0 |
 | [jigsaw-planet](https://github.com/WPPlugins/jigsaw-planet) | 4 | 0 |
 | [woocommerce-total-web-solutions-gateway](https://github.com/WPPlugins/woocommerce-total-web-solutions-gateway) | 4 | 0 |
-| [hawaiian-characters](https://github.com/WPPlugins/hawaiian-characters) | 4 | 0 |
 
 ## Top 15 by Stars
 
