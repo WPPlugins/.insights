@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-12-07T09:12:33.668Z",
+  "generated_at": "2026-12-08T02:50:47.563Z",
   "org": "WPPlugins",
-  "total_repos": 21207,
-  "main_branch_repos": 20661,
+  "total_repos": 21358,
+  "main_branch_repos": 20812,
   "master_branch_repos": 546,
   "total_stars": 527,
   "total_forks": 636,
-  "views_14d_total": 1734,
-  "clones_14d_total": 72287,
-  "traffic_repos_covered": 5000,
+  "views_14d_total": 1940,
+  "clones_14d_total": 80458,
+  "traffic_repos_covered": 5500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10893,
+  "rate_limit_remaining": 10901,
   "top_by_views_14d": [
     {
+      "name": "wp-logo-showcase-responsive-slider-slider",
+      "views_14d": 16,
+      "stars": 0
+    },
+    {
       "name": "wpml-to-multilingualpress",
-      "views_14d": 15,
+      "views_14d": 13,
       "stars": 3
     },
     {
@@ -39,6 +44,11 @@
       "stars": 0
     },
     {
+      "name": "flexible-shipping",
+      "views_14d": 8,
+      "stars": 0
+    },
+    {
       "name": "wp-recipe-maker",
       "views_14d": 6,
       "stars": 1
@@ -47,11 +57,6 @@
       "name": "wp-store-locator",
       "views_14d": 6,
       "stars": 1
-    },
-    {
-      "name": "yith-woocommerce-product-add-ons",
-      "views_14d": 6,
-      "stars": 0
     },
     {
       "name": "cache-external-scripts",
@@ -64,7 +69,7 @@
       "stars": 0
     },
     {
-      "name": "beaver-builder-lite-version",
+      "name": "yith-woocommerce-product-add-ons",
       "views_14d": 5,
       "stars": 0
     },
@@ -74,17 +79,12 @@
       "stars": 0
     },
     {
+      "name": "pojo-accessibility",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
       "name": "facebook-dashboard",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "beds24-online-booking",
-      "views_14d": 4,
-      "stars": 0
-    },
-    {
-      "name": "jigsaw-planet",
       "views_14d": 4,
       "stars": 0
     }
