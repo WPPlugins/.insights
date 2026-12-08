@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-08T02:50:47.563Z`
+Updated: `2026-12-08T19:11:42.183Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 21358 |
-| Repos on `main` | 20812 |
+| Total mirrored repos | 21662 |
+| Repos on `main` | 21116 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
-| Total forks | 636 |
-| Recorded 14-day views | 1940 |
-| Recorded 14-day clones | 80458 |
-| Repos with traffic snapshot | 5500 |
+| Total forks | 637 |
+| Recorded 14-day views | 2133 |
+| Recorded 14-day clones | 87432 |
+| Repos with traffic snapshot | 6000 |
 
 ## Top 15 by 14-Day Views
 
@@ -24,14 +24,14 @@ Updated: `2026-12-08T02:50:47.563Z`
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 8 | 0 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
 | [flexible-shipping](https://github.com/WPPlugins/flexible-shipping) | 8 | 0 |
+| [funcaptcha](https://github.com/WPPlugins/funcaptcha) | 8 | 0 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 6 | 1 |
 | [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
+| [image-nsfw](https://github.com/WPPlugins/image-nsfw) | 6 | 0 |
 | [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 | [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
 | [yith-woocommerce-product-add-ons](https://github.com/WPPlugins/yith-woocommerce-product-add-ons) | 5 | 0 |
 | [yith-product-size-charts-for-woocommerce](https://github.com/WPPlugins/yith-product-size-charts-for-woocommerce) | 5 | 0 |
-| [pojo-accessibility](https://github.com/WPPlugins/pojo-accessibility) | 5 | 0 |
-| [facebook-dashboard](https://github.com/WPPlugins/facebook-dashboard) | 4 | 0 |
 
 ## Top 15 by Stars
 
