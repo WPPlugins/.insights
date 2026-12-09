@@ -1,37 +1,37 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-08T19:11:42.183Z`
+Updated: `2026-12-09T12:15:54.326Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 21662 |
-| Repos on `main` | 21116 |
+| Total mirrored repos | 21787 |
+| Repos on `main` | 21241 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
 | Total forks | 637 |
-| Recorded 14-day views | 2133 |
-| Recorded 14-day clones | 87432 |
-| Repos with traffic snapshot | 6000 |
+| Recorded 14-day views | 2338 |
+| Recorded 14-day clones | 94909 |
+| Repos with traffic snapshot | 6500 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
-| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 16 | 0 |
+| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 15 | 0 |
 | [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 13 | 3 |
 | [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
-| [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 8 | 3 |
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 8 | 0 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
-| [flexible-shipping](https://github.com/WPPlugins/flexible-shipping) | 8 | 0 |
 | [funcaptcha](https://github.com/WPPlugins/funcaptcha) | 8 | 0 |
+| [duplicate-page](https://github.com/WPPlugins/duplicate-page) | 8 | 0 |
+| [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 7 | 3 |
+| [flexible-shipping](https://github.com/WPPlugins/flexible-shipping) | 7 | 0 |
+| [wp-biblia-catolica-widget](https://github.com/WPPlugins/wp-biblia-catolica-widget) | 7 | 0 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 6 | 1 |
-| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 6 | 1 |
-| [image-nsfw](https://github.com/WPPlugins/image-nsfw) | 6 | 0 |
+| [wp-store-locator](https://github.com/WPPlugins/wp-store-locator) | 5 | 1 |
 | [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 | [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
 | [yith-woocommerce-product-add-ons](https://github.com/WPPlugins/yith-woocommerce-product-add-ons) | 5 | 0 |
-| [yith-product-size-charts-for-woocommerce](https://github.com/WPPlugins/yith-product-size-charts-for-woocommerce) | 5 | 0 |
 
 ## Top 15 by Stars
 
