@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T12:15:54.326Z",
+  "generated_at": "2026-12-10T03:53:17.090Z",
   "org": "WPPlugins",
-  "total_repos": 21787,
-  "main_branch_repos": 21241,
+  "total_repos": 21946,
+  "main_branch_repos": 21400,
   "master_branch_repos": 546,
   "total_stars": 527,
-  "total_forks": 637,
-  "views_14d_total": 2338,
-  "clones_14d_total": 94909,
-  "traffic_repos_covered": 6500,
+  "total_forks": 638,
+  "views_14d_total": 2510,
+  "clones_14d_total": 101589,
+  "traffic_repos_covered": 7000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10881,
+  "rate_limit_remaining": 10884,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
@@ -20,17 +20,12 @@
     },
     {
       "name": "wpml-to-multilingualpress",
-      "views_14d": 13,
+      "views_14d": 10,
       "stars": 3
     },
     {
       "name": "wp-accessibility",
       "views_14d": 10,
-      "stars": 0
-    },
-    {
-      "name": "sitepress-multilingual-cms",
-      "views_14d": 8,
       "stars": 0
     },
     {
@@ -49,19 +44,19 @@
       "stars": 0
     },
     {
-      "name": "bookly-responsive-appointment-booking-tool",
-      "views_14d": 7,
-      "stars": 3
-    },
-    {
-      "name": "flexible-shipping",
-      "views_14d": 7,
-      "stars": 0
-    },
-    {
       "name": "wp-biblia-catolica-widget",
       "views_14d": 7,
       "stars": 0
+    },
+    {
+      "name": "goodbye-captcha",
+      "views_14d": 7,
+      "stars": 1
+    },
+    {
+      "name": "learnpress",
+      "views_14d": 7,
+      "stars": 1
     },
     {
       "name": "wp-recipe-maker",
@@ -69,24 +64,29 @@
       "stars": 1
     },
     {
-      "name": "wp-store-locator",
+      "name": "bookly-responsive-appointment-booking-tool",
+      "views_14d": 6,
+      "stars": 3
+    },
+    {
+      "name": "flexible-shipping",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
+      "name": "integria-ims-wp",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
+      "name": "sitepress-multilingual-cms",
       "views_14d": 5,
-      "stars": 1
+      "stars": 0
     },
     {
       "name": "cache-external-scripts",
       "views_14d": 5,
       "stars": 1
-    },
-    {
-      "name": "the-online-booking-system",
-      "views_14d": 5,
-      "stars": 0
-    },
-    {
-      "name": "yith-woocommerce-product-add-ons",
-      "views_14d": 5,
-      "stars": 0
     }
   ],
   "top_by_stars": [
