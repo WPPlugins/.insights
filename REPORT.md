@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-10T03:53:17.090Z`
+Updated: `2026-12-10T23:48:09.669Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 21946 |
-| Repos on `main` | 21400 |
+| Total mirrored repos | 22062 |
+| Repos on `main` | 21516 |
 | Repos still on `master` | 546 |
 | Total stars | 527 |
-| Total forks | 638 |
-| Recorded 14-day views | 2510 |
-| Recorded 14-day clones | 101589 |
-| Repos with traffic snapshot | 7000 |
+| Total forks | 639 |
+| Recorded 14-day views | 2733 |
+| Recorded 14-day clones | 110277 |
+| Repos with traffic snapshot | 7500 |
 
 ## Top 15 by 14-Day Views
 
@@ -30,8 +30,8 @@ Updated: `2026-12-10T03:53:17.090Z`
 | [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 6 | 3 |
 | [flexible-shipping](https://github.com/WPPlugins/flexible-shipping) | 6 | 0 |
 | [integria-ims-wp](https://github.com/WPPlugins/integria-ims-wp) | 6 | 0 |
+| [petfinder-listings](https://github.com/WPPlugins/petfinder-listings) | 6 | 0 |
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 5 | 0 |
-| [cache-external-scripts](https://github.com/WPPlugins/cache-external-scripts) | 5 | 1 |
 
 ## Top 15 by Stars
 

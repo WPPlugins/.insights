@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T03:53:17.090Z",
+  "generated_at": "2026-12-10T23:48:09.669Z",
   "org": "WPPlugins",
-  "total_repos": 21946,
-  "main_branch_repos": 21400,
+  "total_repos": 22062,
+  "main_branch_repos": 21516,
   "master_branch_repos": 546,
   "total_stars": 527,
-  "total_forks": 638,
-  "views_14d_total": 2510,
-  "clones_14d_total": 101589,
-  "traffic_repos_covered": 7000,
+  "total_forks": 639,
+  "views_14d_total": 2733,
+  "clones_14d_total": 110277,
+  "traffic_repos_covered": 7500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10884,
+  "rate_limit_remaining": 10874,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
@@ -79,14 +79,14 @@
       "stars": 0
     },
     {
-      "name": "sitepress-multilingual-cms",
-      "views_14d": 5,
+      "name": "petfinder-listings",
+      "views_14d": 6,
       "stars": 0
     },
     {
-      "name": "cache-external-scripts",
+      "name": "sitepress-multilingual-cms",
       "views_14d": 5,
-      "stars": 1
+      "stars": 0
     }
   ],
   "top_by_stars": [
