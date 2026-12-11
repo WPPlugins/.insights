@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T23:48:09.669Z",
+  "generated_at": "2026-12-11T16:03:38.516Z",
   "org": "WPPlugins",
-  "total_repos": 22062,
-  "main_branch_repos": 21516,
+  "total_repos": 22221,
+  "main_branch_repos": 21675,
   "master_branch_repos": 546,
-  "total_stars": 527,
+  "total_stars": 529,
   "total_forks": 639,
-  "views_14d_total": 2733,
-  "clones_14d_total": 110277,
-  "traffic_repos_covered": 7500,
+  "views_14d_total": 2911,
+  "clones_14d_total": 118293,
+  "traffic_repos_covered": 8000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10874,
+  "rate_limit_remaining": 10840,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
@@ -27,6 +27,11 @@
       "name": "wp-accessibility",
       "views_14d": 10,
       "stars": 0
+    },
+    {
+      "name": "simple-job-board",
+      "views_14d": 10,
+      "stars": 1
     },
     {
       "name": "bangla-font-fixer",
@@ -54,11 +59,6 @@
       "stars": 1
     },
     {
-      "name": "learnpress",
-      "views_14d": 7,
-      "stars": 1
-    },
-    {
       "name": "wp-recipe-maker",
       "views_14d": 6,
       "stars": 1
@@ -69,22 +69,22 @@
       "stars": 3
     },
     {
-      "name": "flexible-shipping",
-      "views_14d": 6,
-      "stars": 0
-    },
-    {
-      "name": "integria-ims-wp",
-      "views_14d": 6,
-      "stars": 0
-    },
-    {
       "name": "petfinder-listings",
       "views_14d": 6,
       "stars": 0
     },
     {
+      "name": "limit-login-attempts-reloaded",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
       "name": "sitepress-multilingual-cms",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
+      "name": "the-online-booking-system",
       "views_14d": 5,
       "stars": 0
     }

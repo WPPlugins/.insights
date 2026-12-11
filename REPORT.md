@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-10T23:48:09.669Z`
+Updated: `2026-12-11T16:03:38.516Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 22062 |
-| Repos on `main` | 21516 |
+| Total mirrored repos | 22221 |
+| Repos on `main` | 21675 |
 | Repos still on `master` | 546 |
-| Total stars | 527 |
+| Total stars | 529 |
 | Total forks | 639 |
-| Recorded 14-day views | 2733 |
-| Recorded 14-day clones | 110277 |
-| Repos with traffic snapshot | 7500 |
+| Recorded 14-day views | 2911 |
+| Recorded 14-day clones | 118293 |
+| Repos with traffic snapshot | 8000 |
 
 ## Top 15 by 14-Day Views
 
@@ -20,18 +20,18 @@ Updated: `2026-12-10T23:48:09.669Z`
 | [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 15 | 0 |
 | [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 10 | 3 |
 | [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
+| [simple-job-board](https://github.com/WPPlugins/simple-job-board) | 10 | 1 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
 | [funcaptcha](https://github.com/WPPlugins/funcaptcha) | 8 | 0 |
 | [duplicate-page](https://github.com/WPPlugins/duplicate-page) | 8 | 0 |
 | [wp-biblia-catolica-widget](https://github.com/WPPlugins/wp-biblia-catolica-widget) | 7 | 0 |
 | [goodbye-captcha](https://github.com/WPPlugins/goodbye-captcha) | 7 | 1 |
-| [learnpress](https://github.com/WPPlugins/learnpress) | 7 | 1 |
 | [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 6 | 1 |
 | [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 6 | 3 |
-| [flexible-shipping](https://github.com/WPPlugins/flexible-shipping) | 6 | 0 |
-| [integria-ims-wp](https://github.com/WPPlugins/integria-ims-wp) | 6 | 0 |
 | [petfinder-listings](https://github.com/WPPlugins/petfinder-listings) | 6 | 0 |
+| [limit-login-attempts-reloaded](https://github.com/WPPlugins/limit-login-attempts-reloaded) | 6 | 0 |
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 5 | 0 |
+| [the-online-booking-system](https://github.com/WPPlugins/the-online-booking-system) | 5 | 0 |
 
 ## Top 15 by Stars
 
