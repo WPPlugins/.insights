@@ -1,17 +1,17 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-13T05:09:34.405Z`
+Updated: `2026-12-13T22:29:28.974Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 22483 |
-| Repos on `main` | 21937 |
+| Total mirrored repos | 22588 |
+| Repos on `main` | 22042 |
 | Repos still on `master` | 546 |
 | Total stars | 530 |
 | Total forks | 639 |
-| Recorded 14-day views | 3243 |
-| Recorded 14-day clones | 126101 |
-| Repos with traffic snapshot | 9000 |
+| Recorded 14-day views | 3464 |
+| Recorded 14-day clones | 135162 |
+| Repos with traffic snapshot | 9500 |
 
 ## Top 15 by 14-Day Views
 
