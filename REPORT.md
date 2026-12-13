@@ -1,25 +1,25 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-12T10:12:27.234Z`
+Updated: `2026-12-13T05:09:34.405Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 22381 |
-| Repos on `main` | 21835 |
+| Total mirrored repos | 22483 |
+| Repos on `main` | 21937 |
 | Repos still on `master` | 546 |
 | Total stars | 530 |
 | Total forks | 639 |
-| Recorded 14-day views | 3106 |
-| Recorded 14-day clones | 126949 |
-| Repos with traffic snapshot | 8500 |
+| Recorded 14-day views | 3243 |
+| Recorded 14-day clones | 126101 |
+| Repos with traffic snapshot | 9000 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
-| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 15 | 0 |
-| [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 10 | 3 |
+| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 14 | 0 |
 | [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
+| [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 9 | 3 |
 | [simple-job-board](https://github.com/WPPlugins/simple-job-board) | 9 | 1 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
 | [funcaptcha](https://github.com/WPPlugins/funcaptcha) | 8 | 0 |
@@ -28,10 +28,10 @@ Updated: `2026-12-12T10:12:27.234Z`
 | [wp-biblia-catolica-widget](https://github.com/WPPlugins/wp-biblia-catolica-widget) | 7 | 0 |
 | [goodbye-captcha](https://github.com/WPPlugins/goodbye-captcha) | 7 | 1 |
 | [facebook-registration-tool](https://github.com/WPPlugins/facebook-registration-tool) | 7 | 0 |
-| [wp-recipe-maker](https://github.com/WPPlugins/wp-recipe-maker) | 6 | 1 |
-| [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 6 | 3 |
 | [petfinder-listings](https://github.com/WPPlugins/petfinder-listings) | 6 | 0 |
 | [limit-login-attempts-reloaded](https://github.com/WPPlugins/limit-login-attempts-reloaded) | 6 | 0 |
+| [toolshot-player](https://github.com/WPPlugins/toolshot-player) | 6 | 0 |
+| [bookly-responsive-appointment-booking-tool](https://github.com/WPPlugins/bookly-responsive-appointment-booking-tool) | 5 | 3 |
 
 ## Top 15 by Stars
 

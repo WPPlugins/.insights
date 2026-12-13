@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12T10:12:27.234Z",
+  "generated_at": "2026-12-13T05:09:34.405Z",
   "org": "WPPlugins",
-  "total_repos": 22381,
-  "main_branch_repos": 21835,
+  "total_repos": 22483,
+  "main_branch_repos": 21937,
   "master_branch_repos": 546,
   "total_stars": 530,
   "total_forks": 639,
-  "views_14d_total": 3106,
-  "clones_14d_total": 126949,
-  "traffic_repos_covered": 8500,
+  "views_14d_total": 3243,
+  "clones_14d_total": 126101,
+  "traffic_repos_covered": 9000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10858,
+  "rate_limit_remaining": 10873,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
-      "views_14d": 15,
+      "views_14d": 14,
       "stars": 0
-    },
-    {
-      "name": "wpml-to-multilingualpress",
-      "views_14d": 10,
-      "stars": 3
     },
     {
       "name": "wp-accessibility",
       "views_14d": 10,
       "stars": 0
+    },
+    {
+      "name": "wpml-to-multilingualpress",
+      "views_14d": 9,
+      "stars": 3
     },
     {
       "name": "simple-job-board",
@@ -69,16 +69,6 @@
       "stars": 0
     },
     {
-      "name": "wp-recipe-maker",
-      "views_14d": 6,
-      "stars": 1
-    },
-    {
-      "name": "bookly-responsive-appointment-booking-tool",
-      "views_14d": 6,
-      "stars": 3
-    },
-    {
       "name": "petfinder-listings",
       "views_14d": 6,
       "stars": 0
@@ -87,6 +77,16 @@
       "name": "limit-login-attempts-reloaded",
       "views_14d": 6,
       "stars": 0
+    },
+    {
+      "name": "toolshot-player",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
+      "name": "bookly-responsive-appointment-booking-tool",
+      "views_14d": 5,
+      "stars": 3
     }
   ],
   "top_by_stars": [
