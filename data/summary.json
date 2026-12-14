@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13T22:29:28.974Z",
+  "generated_at": "2026-12-14T15:03:20.477Z",
   "org": "WPPlugins",
-  "total_repos": 22588,
-  "main_branch_repos": 22042,
+  "total_repos": 22902,
+  "main_branch_repos": 22356,
   "master_branch_repos": 546,
-  "total_stars": 530,
+  "total_stars": 528,
   "total_forks": 639,
-  "views_14d_total": 3464,
-  "clones_14d_total": 135162,
-  "traffic_repos_covered": 9500,
+  "views_14d_total": 3575,
+  "clones_14d_total": 133246,
+  "traffic_repos_covered": 10000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10874,
+  "rate_limit_remaining": 10868,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
@@ -22,11 +22,6 @@
       "name": "wp-accessibility",
       "views_14d": 10,
       "stars": 0
-    },
-    {
-      "name": "wpml-to-multilingualpress",
-      "views_14d": 9,
-      "stars": 3
     },
     {
       "name": "simple-job-board",
@@ -49,9 +44,14 @@
       "stars": 0
     },
     {
-      "name": "yupoo-plugin",
+      "name": "wp-responsive-recent-post-slider",
       "views_14d": 8,
       "stars": 0
+    },
+    {
+      "name": "wpml-to-multilingualpress",
+      "views_14d": 7,
+      "stars": 3
     },
     {
       "name": "wp-biblia-catolica-widget",
@@ -69,8 +69,13 @@
       "stars": 0
     },
     {
-      "name": "petfinder-listings",
-      "views_14d": 6,
+      "name": "yupoo-plugin",
+      "views_14d": 7,
+      "stars": 0
+    },
+    {
+      "name": "ngentube",
+      "views_14d": 7,
       "stars": 0
     },
     {
@@ -82,11 +87,6 @@
       "name": "toolshot-player",
       "views_14d": 6,
       "stars": 0
-    },
-    {
-      "name": "bookly-responsive-appointment-booking-tool",
-      "views_14d": 5,
-      "stars": 3
     }
   ],
   "top_by_stars": [
