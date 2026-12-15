@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T15:03:20.477Z",
+  "generated_at": "2026-12-15T14:44:18.242Z",
   "org": "WPPlugins",
-  "total_repos": 22902,
-  "main_branch_repos": 22356,
+  "total_repos": 23065,
+  "main_branch_repos": 22519,
   "master_branch_repos": 546,
   "total_stars": 528,
   "total_forks": 639,
-  "views_14d_total": 3575,
-  "clones_14d_total": 133246,
-  "traffic_repos_covered": 10000,
+  "views_14d_total": 3741,
+  "clones_14d_total": 139069,
+  "traffic_repos_covered": 10500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10868,
+  "rate_limit_remaining": 10822,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
@@ -44,21 +44,6 @@
       "stars": 0
     },
     {
-      "name": "wp-responsive-recent-post-slider",
-      "views_14d": 8,
-      "stars": 0
-    },
-    {
-      "name": "wpml-to-multilingualpress",
-      "views_14d": 7,
-      "stars": 3
-    },
-    {
-      "name": "wp-biblia-catolica-widget",
-      "views_14d": 7,
-      "stars": 0
-    },
-    {
       "name": "goodbye-captcha",
       "views_14d": 7,
       "stars": 1
@@ -79,14 +64,29 @@
       "stars": 0
     },
     {
-      "name": "limit-login-attempts-reloaded",
+      "name": "wpml-to-multilingualpress",
       "views_14d": 6,
-      "stars": 0
+      "stars": 3
     },
     {
       "name": "toolshot-player",
       "views_14d": 6,
       "stars": 0
+    },
+    {
+      "name": "wp-responsive-recent-post-slider",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
+      "name": "permalink-manager",
+      "views_14d": 6,
+      "stars": 0
+    },
+    {
+      "name": "canva",
+      "views_14d": 6,
+      "stars": 1
     }
   ],
   "top_by_stars": [
