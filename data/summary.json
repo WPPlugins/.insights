@@ -1,26 +1,21 @@
 {
-  "generated_at": "2026-12-15T14:44:18.242Z",
+  "generated_at": "2026-12-16T09:10:30.797Z",
   "org": "WPPlugins",
-  "total_repos": 23065,
-  "main_branch_repos": 22519,
+  "total_repos": 23215,
+  "main_branch_repos": 22669,
   "master_branch_repos": 546,
   "total_stars": 528,
   "total_forks": 639,
-  "views_14d_total": 3741,
-  "clones_14d_total": 139069,
-  "traffic_repos_covered": 10500,
+  "views_14d_total": 3847,
+  "clones_14d_total": 117785,
+  "traffic_repos_covered": 11000,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10822,
+  "rate_limit_remaining": 10921,
   "top_by_views_14d": [
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
-      "views_14d": 14,
-      "stars": 0
-    },
-    {
-      "name": "wp-accessibility",
-      "views_14d": 10,
+      "views_14d": 13,
       "stars": 0
     },
     {
@@ -44,11 +39,6 @@
       "stars": 0
     },
     {
-      "name": "goodbye-captcha",
-      "views_14d": 7,
-      "stars": 1
-    },
-    {
       "name": "facebook-registration-tool",
       "views_14d": 7,
       "stars": 0
@@ -59,17 +49,12 @@
       "stars": 0
     },
     {
-      "name": "ngentube",
-      "views_14d": 7,
+      "name": "toolshot-player",
+      "views_14d": 6,
       "stars": 0
     },
     {
-      "name": "wpml-to-multilingualpress",
-      "views_14d": 6,
-      "stars": 3
-    },
-    {
-      "name": "toolshot-player",
+      "name": "ngentube",
       "views_14d": 6,
       "stars": 0
     },
@@ -79,14 +64,29 @@
       "stars": 0
     },
     {
-      "name": "permalink-manager",
-      "views_14d": 6,
-      "stars": 0
-    },
-    {
       "name": "canva",
       "views_14d": 6,
       "stars": 1
+    },
+    {
+      "name": "sitepress-multilingual-cms",
+      "views_14d": 5,
+      "stars": 0
+    },
+    {
+      "name": "goodbye-captcha",
+      "views_14d": 5,
+      "stars": 1
+    },
+    {
+      "name": "paid-member-subscriptions",
+      "views_14d": 5,
+      "stars": 2
+    },
+    {
+      "name": "auxin-elements",
+      "views_14d": 5,
+      "stars": 0
     }
   ],
   "top_by_stars": [

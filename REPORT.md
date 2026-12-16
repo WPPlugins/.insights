@@ -1,37 +1,37 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-15T14:44:18.242Z`
+Updated: `2026-12-16T09:10:30.797Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 23065 |
-| Repos on `main` | 22519 |
+| Total mirrored repos | 23215 |
+| Repos on `main` | 22669 |
 | Repos still on `master` | 546 |
 | Total stars | 528 |
 | Total forks | 639 |
-| Recorded 14-day views | 3741 |
-| Recorded 14-day clones | 139069 |
-| Repos with traffic snapshot | 10500 |
+| Recorded 14-day views | 3847 |
+| Recorded 14-day clones | 117785 |
+| Repos with traffic snapshot | 11000 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
-| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 14 | 0 |
-| [wp-accessibility](https://github.com/WPPlugins/wp-accessibility) | 10 | 0 |
+| [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 13 | 0 |
 | [simple-job-board](https://github.com/WPPlugins/simple-job-board) | 9 | 1 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
 | [funcaptcha](https://github.com/WPPlugins/funcaptcha) | 8 | 0 |
 | [duplicate-page](https://github.com/WPPlugins/duplicate-page) | 8 | 0 |
-| [goodbye-captcha](https://github.com/WPPlugins/goodbye-captcha) | 7 | 1 |
 | [facebook-registration-tool](https://github.com/WPPlugins/facebook-registration-tool) | 7 | 0 |
 | [yupoo-plugin](https://github.com/WPPlugins/yupoo-plugin) | 7 | 0 |
-| [ngentube](https://github.com/WPPlugins/ngentube) | 7 | 0 |
-| [wpml-to-multilingualpress](https://github.com/WPPlugins/wpml-to-multilingualpress) | 6 | 3 |
 | [toolshot-player](https://github.com/WPPlugins/toolshot-player) | 6 | 0 |
+| [ngentube](https://github.com/WPPlugins/ngentube) | 6 | 0 |
 | [wp-responsive-recent-post-slider](https://github.com/WPPlugins/wp-responsive-recent-post-slider) | 6 | 0 |
-| [permalink-manager](https://github.com/WPPlugins/permalink-manager) | 6 | 0 |
 | [canva](https://github.com/WPPlugins/canva) | 6 | 1 |
+| [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 5 | 0 |
+| [goodbye-captcha](https://github.com/WPPlugins/goodbye-captcha) | 5 | 1 |
+| [paid-member-subscriptions](https://github.com/WPPlugins/paid-member-subscriptions) | 5 | 2 |
+| [auxin-elements](https://github.com/WPPlugins/auxin-elements) | 5 | 0 |
 
 ## Top 15 by Stars
 
