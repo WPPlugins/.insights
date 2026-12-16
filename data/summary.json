@@ -1,18 +1,23 @@
 {
-  "generated_at": "2026-12-16T09:10:30.797Z",
+  "generated_at": "2026-12-16T21:42:43.109Z",
   "org": "WPPlugins",
-  "total_repos": 23215,
-  "main_branch_repos": 22669,
+  "total_repos": 23345,
+  "main_branch_repos": 22799,
   "master_branch_repos": 546,
   "total_stars": 528,
   "total_forks": 639,
-  "views_14d_total": 3847,
-  "clones_14d_total": 117785,
-  "traffic_repos_covered": 11000,
+  "views_14d_total": 4104,
+  "clones_14d_total": 125097,
+  "traffic_repos_covered": 11500,
   "traffic_synced_this_run": 500,
   "stopped_for_budget": false,
-  "rate_limit_remaining": 10921,
+  "rate_limit_remaining": 10875,
   "top_by_views_14d": [
+    {
+      "name": "time-limited-account",
+      "views_14d": 27,
+      "stars": 0
+    },
     {
       "name": "wp-logo-showcase-responsive-slider-slider",
       "views_14d": 13,
@@ -82,11 +87,6 @@
       "name": "paid-member-subscriptions",
       "views_14d": 5,
       "stars": 2
-    },
-    {
-      "name": "auxin-elements",
-      "views_14d": 5,
-      "stars": 0
     }
   ],
   "top_by_stars": [

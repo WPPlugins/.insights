@@ -1,22 +1,23 @@
 # WPPlugins Organization Insights
 
-Updated: `2026-12-16T09:10:30.797Z`
+Updated: `2026-12-16T21:42:43.109Z`
 
 | Metric | Value |
 | :--- | ---: |
-| Total mirrored repos | 23215 |
-| Repos on `main` | 22669 |
+| Total mirrored repos | 23345 |
+| Repos on `main` | 22799 |
 | Repos still on `master` | 546 |
 | Total stars | 528 |
 | Total forks | 639 |
-| Recorded 14-day views | 3847 |
-| Recorded 14-day clones | 117785 |
-| Repos with traffic snapshot | 11000 |
+| Recorded 14-day views | 4104 |
+| Recorded 14-day clones | 125097 |
+| Repos with traffic snapshot | 11500 |
 
 ## Top 15 by 14-Day Views
 
 | Plugin | 14d Views | Stars |
 | :--- | ---: | ---: |
+| [time-limited-account](https://github.com/WPPlugins/time-limited-account) | 27 | 0 |
 | [wp-logo-showcase-responsive-slider-slider](https://github.com/WPPlugins/wp-logo-showcase-responsive-slider-slider) | 13 | 0 |
 | [simple-job-board](https://github.com/WPPlugins/simple-job-board) | 9 | 1 |
 | [bangla-font-fixer](https://github.com/WPPlugins/bangla-font-fixer) | 8 | 0 |
@@ -31,7 +32,6 @@ Updated: `2026-12-16T09:10:30.797Z`
 | [sitepress-multilingual-cms](https://github.com/WPPlugins/sitepress-multilingual-cms) | 5 | 0 |
 | [goodbye-captcha](https://github.com/WPPlugins/goodbye-captcha) | 5 | 1 |
 | [paid-member-subscriptions](https://github.com/WPPlugins/paid-member-subscriptions) | 5 | 2 |
-| [auxin-elements](https://github.com/WPPlugins/auxin-elements) | 5 | 0 |
 
 ## Top 15 by Stars
 
